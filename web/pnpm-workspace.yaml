@@ -3,3 +3,5 @@ allowBuilds:
   unrs-resolver: false
 minimumReleaseAgeExclude:
   - '@hookform/resolvers@5.7.1'
+overrides:
+  vite@>=8.2.0 <8.2.5: 8.2.6
